@@ -9321,8 +9321,8 @@ p.Dr()
 A.aE8()
 return A.R(null,r)}})
 return A.S($async$ajc,r)},
-aE8(){var s,r,q,p,o,n="https://atechnosmedia.com:3006",m=null,l="query",k="campaignActiveData",j=t.N,i=t.z,h=A.ai(["transports",A.a(["websocket"],t.s),"autoConnect",!0],j,i),g=A.c2(n),f=g.gd1()+"://"+g.gic(g)+":"+g.gly(g),e=g.gbJ(g),d=$.af0.a_(0,f)&&$.af0.h(0,f).d.a_(0,e),c=h.h(0,"forceNew")===!0||h.h(0,"force new connection")===!0||!1===h.h(0,"multiplex")||d,b=A.bs("io")
-if(c){$.asF().ao(B.m,"ignoring socket cache for https://atechnosmedia.com:3006",m,m)
+aE8(){var s,r,q,p,o,n="https://backend.airtelquiz.airtel.cd",m=null,l="query",k="campaignActiveData",j=t.N,i=t.z,h=A.ai(["transports",A.a(["websocket"],t.s),"autoConnect",!0],j,i),g=A.c2(n),f=g.gd1()+"://"+g.gic(g)+":"+g.gly(g),e=g.gbJ(g),d=$.af0.a_(0,f)&&$.af0.h(0,f).d.a_(0,e),c=h.h(0,"forceNew")===!0||h.h(0,"force new connection")===!0||!1===h.h(0,"multiplex")||d,b=A.bs("io")
+if(c){$.asF().ao(B.m,"ignoring socket cache for https://backend.airtelquiz.airtel.cd",m,m)
 b.b=A.ama(h,n)}else{s=$.af0.h(0,f)
 if(s==null){s=A.ama(h,n)
 $.af0.l(0,f,s)}b.b=s}if(g.gik(g).length!==0&&h.h(0,l)==null)h.l(0,l,g.gik(g))
@@ -77623,7 +77623,7 @@ $.anN=""
 $.anO=null
 $.ap3=A.u(t.N,t.xd)
 $.app=A.u(t.C_,t.e)
-$.au1="https://atechnosmedia.com:3006/"
+$.au1="https://backend.airtelquiz.airtel.cd/"
 $.agB=0
 $.i9=null
 $.BI=null
